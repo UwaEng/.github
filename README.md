@@ -1,12 +1,10 @@
-<h1 align="center">Welcome to <b>UwaEng</b>!</h1>
+<h1 align="center">欢迎来到<b>水下工程社</b>！</h1>
 
 <p align="center">
-  English | <a href="https://codeberg.org/UwaEng/.profile/src/branch/main/README-zh_CN.md">中文</a>
+  <a href="https://codeberg.org/UwaEng/.profile/src/branch/main/README-en_US.md">English</a> | 中文
 </p>
 
-**UwaEng** stands for _Underwater Engineering_,
-this is the official GitHub organization of the **Underwater Engineering Club**at PKUS
-(_The Affiliated High School of Peking University_).
+**UwaEng** 代表 _Underwater Engineering_（水下工程），
+这里是北大附中**水下工程社**的官方Codeberg组织。
 
-If you are new here, make sure you check out [our website](https://uwaeng.codeberg.page), which includes introduction, contact, and more!
-Or simply feel free to scroll around our repos.
+推荐查看[我们的社团网站](https://uwaeng.codeberg.page)，包含介绍、联系方式，及更多信息！
