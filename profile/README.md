@@ -1,7 +1,7 @@
 <h1 align="center">欢迎来到<b>水下工程社</b>！</h1>
 
 <p align="center">
-  <a href="https://codeberg.org/UwaEng/.profile/src/branch/main/README-en_US.md">English</a> | 中文
+  <a href="https://github.com/UwaEng/.github/blob/main/profile/README-en_US.md">English</a> | 中文
 </p>
 
 **UwaEng** 代表 _Underwater Engineering_（水下工程），

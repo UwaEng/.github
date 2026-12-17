@@ -1,7 +1,7 @@
 <h1 align="center">Welcome to <b>UwaEng</b>!</h1>
 
 <p align="center">
-  English | <a href="https://codeberg.org/UwaEng/.profile/src/branch/main/README.md">中文</a>
+  English | <a href="https://github.com/UwaEng/.github/blob/main/profile/README.md">中文</a>
 </p>
 
 **UwaEng** stands for _Underwater Engineering_,
